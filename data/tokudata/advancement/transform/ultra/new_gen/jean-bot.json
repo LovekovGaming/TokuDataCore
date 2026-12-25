@@ -14,7 +14,7 @@
             "predicate": {
               "equipment": {
                 "feet": {
-                  "items": "ultracraft:ultra_zero_eye",
+                  "items": "ultracraft:jean_bot_core",
             "predicates": {
               "minecraft:custom_data": {
                 "Update_form": false
@@ -27,7 +27,7 @@
         ],
         "items": [
           {
-            "items": "ultracraft:ultra_zero_eye",
+            "items": "ultracraft:jean_bot_core",
             "predicates": {
               "minecraft:custom_data": {
                 "Update_form": false
@@ -39,6 +39,6 @@
     }
   },
   "rewards": {
-    "function": "tokudata:transform/ultra/heisei/zero"
+    "function": "tokudata:transform/ultra/new_gen/jean-bot"
   }
 }

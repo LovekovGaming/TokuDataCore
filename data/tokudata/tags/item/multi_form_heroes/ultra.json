@@ -1,8 +1,16 @@
 {
   "values": [
+    "ultracraft:beta_capsule",
+    "ultracraft:beta_capsule_zoffy",
     "ultracraft:ultra_eye",
+    "ultracraft:color_timer_jack",
+    "ultracraft:ultra_rings",
+    "ultracraft:color_timer_father",
+    "ultracraft:ultra_badge",
+    "ultracraft:color_timer_mother",
     "ultracraft:leo_ring",
     "ultracraft:king_buckle",
+    "ultracraft:bright_bracelet",
     "ultracraft:tiga_sparklence",
     "ultracraft:black_sparklence",
     "ultracraft:lieflasher",
@@ -14,6 +22,10 @@
     "ultracraft:evoltruster",
     "ultracraft:energy_core",
     "ultracraft:mebius_brace",
-    "ultracraft:ultra_zero_eye"
+    "ultracraft:ultra_zero_eye",
+    "ultracraft:mirror_visor",
+    "ultracraft:jean_bot_core",
+    "ultracraft:gunpad_jean_nine",
+    "ultracraft:color_timer_belial"
   ]
 }
