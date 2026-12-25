@@ -15,7 +15,6 @@ execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenr
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:proto_dragon_fruits_energy_lockseed"}] run scoreboard players set @s toku.form1 6
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:drive_lockseed"}] run scoreboard players set @s toku.form1 7
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:gaim_lockseed"}] run scoreboard players set @s toku.form1 8
-# execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:gaim_lockseed_movie_special"}] run scoreboard players set @s toku.form1 0
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:wizard_lockseed"}] run scoreboard players set @s toku.form1 9
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:fourze_lockseed"}] run scoreboard players set @s toku.form1 10
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:ooo_lockseed"}] run scoreboard players set @s toku.form1 11
@@ -32,7 +31,37 @@ execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenr
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:kuuga_lockseed"}] run scoreboard players set @s toku.form1 22
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:rider_ichigo_lockseed"}] run scoreboard players set @s toku.form1 23
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:showa_rider_lockseed"}] run scoreboard players set @s toku.form1 24
-execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_rider_lockseed"}] run scoreboard players set @s toku.form1 25
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_gaim_lockseed"}] run scoreboard players set @s toku.form1 8
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_wizard_lockseed"}] run scoreboard players set @s toku.form1 9
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_fourze_lockseed"}] run scoreboard players set @s toku.form1 10
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_ooo_lockseed"}] run scoreboard players set @s toku.form1 11
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_w_lockseed"}] run scoreboard players set @s toku.form1 12
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_decade_lockseed"}] run scoreboard players set @s toku.form1 13
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_kiva_lockseed"}] run scoreboard players set @s toku.form1 14
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_den_o_lockseed"}] run scoreboard players set @s toku.form1 15
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_kabuto_lockseed"}] run scoreboard players set @s toku.form1 16
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_hibiki_lockseed"}] run scoreboard players set @s toku.form1 17
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_blade_lockseed"}] run scoreboard players set @s toku.form1 18
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_faiz_lockseed"}] run scoreboard players set @s toku.form1 19
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_ryuki_lockseed"}] run scoreboard players set @s toku.form1 20
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_agito_lockseed"}] run scoreboard players set @s toku.form1 21
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_kuuga_lockseed"}] run scoreboard players set @s toku.form1 22
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:genesis_core"}] run scoreboard players set @s toku.form2 0
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:genesis_core_hex"}] run scoreboard players set @s toku.form2 1
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_gaim_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_wizard_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_fourze_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_ooo_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_w_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_decade_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_kiva_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_den_o_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_kabuto_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_hibiki_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_blade_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_faiz_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_ryuki_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_agito_lockseed"}] run scoreboard players set @s toku.form2 2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:heisei_kuuga_lockseed"}] run scoreboard players set @s toku.form2 2
 scoreboard players operation Form_Difference toku.form1 -= @s toku.form1
 scoreboard players operation Form_Difference toku.form2 -= @s toku.form2

@@ -5,8 +5,8 @@ execute unless data entity @s Inventory[{Slot:100b}].components.minecraft:custom
 
 scoreboard players operation Form_Difference toku.form1 = @s toku.form1
 scoreboard players operation Form_Difference toku.form2 = @s toku.form2
-function tokudata:transform/rider/sengoku_driver
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:basic_proto_ryugen_core"}] run scoreboard players set @s toku.form2 0
+function tokudata:transform/rider/sengoku_driver
 scoreboard players operation Form_Difference toku.form1 -= @s toku.form1
 scoreboard players operation Form_Difference toku.form2 -= @s toku.form2
 function #tokudata:post_check/rider/proto_ryugen

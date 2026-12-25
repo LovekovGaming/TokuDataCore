@@ -1,8 +1,8 @@
 {
   "criteria": {
-	"1": {
-	  "trigger": "minecraft:inventory_changed",
-	  "conditions": {
+    "1": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
         "player": [
           {
             "condition": "minecraft:reference",
@@ -21,7 +21,7 @@
             "predicate": {
               "equipment": {
                 "feet": {
-			  "items": "kamenridercraft:sengoku_driver_baron",
+                  "items": "kamenridercraft:sengoku_driver_baron",
                   "predicates": {
                     "minecraft:custom_data": "{Update_form:1b}"
                   }
@@ -38,9 +38,46 @@
           }
         ]
       }
+    },
+    "2": {
+	  "trigger": "minecraft:inventory_changed",
+	  "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:reference",
+            "name": "tokudata:installed/kamenridercraft"
+          },
+		  {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{attributes:[{base:30.0d,id:\"kamenridercraft:is_transforming\"}]}",
+              "equipment": {
+                "feet": {
+			  "items": "kamenridercraft:sengoku_driver_baron",
+                  "predicates": {
+                    "minecraft:custom_data": "{slot_tex1:\"kamenridercraft:lord_baron\"}"
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "items": [
+		  {
+			"items": "kamenridercraft:sengoku_driver_baron"
+		  }
+		]
+	  }
     }
   },
+  "requirements": [
+    [
+      "1",
+      "2"
+    ]
+  ],
   "rewards": {
-	"function": "tokudata:transform/rider/baron"
+    "function": "tokudata:transform/rider/baron"
   }
 }

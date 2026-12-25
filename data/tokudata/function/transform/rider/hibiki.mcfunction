@@ -4,6 +4,7 @@ function #tokudata:pre_check/rider/hibiki
 execute unless data entity @s Inventory[{Slot:100b}].components.minecraft:custom_data.slot_tex1 run function #tokudata:first_transform/rider/hibiki
 
 scoreboard players operation Form_Difference toku.form1 = @s toku.form1
+function tokudata:transform/rider/oni
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:henshin_onsa"}] run scoreboard players set @s toku.form1 0
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:akanetaka"}] run scoreboard players set @s toku.form1 1
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:henshin_onsa_kurenai_incomplete"}] run scoreboard players set @s toku.form1 2

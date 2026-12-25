@@ -11,6 +11,7 @@ execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenr
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:survive_rekka"}] run scoreboard players set @s toku.form1 4
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:dragranzer"}] run scoreboard players set @s toku.form1 5
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:survive_black"}] run scoreboard players set @s toku.form1 6
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:agito_legend_vent"}] run scoreboard players set @s toku.form1 7
 scoreboard players operation Form_Difference toku.form1 -= @s toku.form1
 function #tokudata:post_check/rider/ryuki
 advancement grant @s only tokudata:hooks/transform

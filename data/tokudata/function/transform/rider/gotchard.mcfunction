@@ -27,6 +27,9 @@ execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenr
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:doctorkozo_ride_chemy_card"}] run scoreboard players set @s toku.form1 20
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:bakuonzemi_ride_chemy_card"}] run scoreboard players set @s toku.form1 21
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:gekiocopter_ride_chemy_card_g"}] run scoreboard players set @s toku.form1 22
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:catchula_ride_chemy_card"}] run scoreboard players set @s toku.form1 23
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:zukyumpire_ride_chemy_card"}] run scoreboard players set @s toku.form1 24
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:kesuzo_ride_chemy_card"}] run scoreboard players set @s toku.form1 25
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:mercurin_ride_chemy_card"}] run scoreboard players set @s toku.form1 36
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:kinkiravina_ride_chemy_card"}] run scoreboard players set @s toku.form1 37
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:gokigenmeteon_ride_chemy_card"}] run scoreboard players set @s toku.form1 38

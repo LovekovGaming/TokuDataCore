@@ -5,9 +5,11 @@ execute unless data entity @s Inventory[{Slot:100b}].components.minecraft:custom
 
 scoreboard players operation Form_Difference toku.form1 = @s toku.form1
 scoreboard players operation Form_Difference toku.form2 = @s toku.form2
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:basic_bujin_gaim_core"}] run scoreboard players set @s toku.form2 0
 function tokudata:transform/rider/sengoku_driver
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:blood_orange_lockseed_ochimusha"}] run scoreboard players set @s toku.form1 33
-execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:basic_bujin_gaim_core"}] run scoreboard players set @s toku.form2 0
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:rengeza_petal"}] run scoreboard players set @s toku.form2 5
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:bujin_gaim_core_ochimusha"}] run scoreboard players set @s toku.form2 6
 scoreboard players operation Form_Difference toku.form1 -= @s toku.form1
 scoreboard players operation Form_Difference toku.form2 -= @s toku.form2
 function #tokudata:post_check/rider/bujin_gaim
