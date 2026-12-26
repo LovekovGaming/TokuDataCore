@@ -27,7 +27,7 @@ execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenr
 # execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:movie_form"}] run scoreboard players set @s toku.form1 20
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:harinezumi_seed_x_egg"}] run scoreboard players set @s toku.form1 21
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:zou_seed_x_eggs"}] run scoreboard players set @s toku.form1 22
-execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:ride_x_eggs_10_en"}] run scoreboard players set @s toku.form1 23
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex1:"kamenridercraft:ride_x_eggs_10_fire"}] run scoreboard players set @s toku.form1 23
 scoreboard players operation Form_Difference toku.form1 -= @s toku.form1
 function #tokudata:post_check/rider/my-th
 advancement grant @s only tokudata:hooks/transform
