@@ -117,6 +117,7 @@ execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenr
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenridercraft:command_twin_buckle_jet"}] run scoreboard players set @s toku.form3 32
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenridercraft:command_twin_buckle_cannon_l"}] run scoreboard players set @s toku.form3 33
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenridercraft:boost_mkii_raise_buckle"}] run scoreboard players set @s toku.form3 35
+execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenridercraft:boost_mkii_raise_buckle"}] unless items entity @s armor.feet *[minecraft:custom_data~{slot_tex2:"kamenridercraft:unite_grip"}] run scoreboard players set @s toku.form3 0
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenridercraft:boost_mkiii_raise_buckle"}] run scoreboard players set @s toku.form3 36
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenridercraft:revice_driver_raise_buckle_geats"}] run scoreboard players set @s toku.form3 39
 execute if items entity @s armor.feet *[minecraft:custom_data~{slot_tex3:"kamenridercraft:two_si_driver_raise_buckle"}] run scoreboard players set @s toku.form3 40
