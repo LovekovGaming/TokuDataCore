@@ -21,7 +21,7 @@
             "predicate": {
               "equipment": {
                 "feet": {
-			  "items": "#tokudata:item_alias/akatsukidriver",
+			  "items": "kamenridercraft:akatsukidriver",
                   "predicates": {
                     "minecraft:custom_data": "{Update_form:1b}"
                   }
